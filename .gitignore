@@ -1,5 +1,10 @@
 .venv/
 build/
 dist/
+node_modules/
+src-tauri/target/
+release/
 __pycache__/
 *.py[cod]
+*.zip
+.DS_Store
